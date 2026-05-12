@@ -1,0 +1,38 @@
+[
+    {
+        "id": 2,
+        "name": "Smart Fitness Watch",
+        "description": "Stylish fitness smartwatch with heart rate monitoring, sleep tracking, and waterproof design.",
+        "price": 4500
+    },
+    {
+        "id": 3,
+        "name": "Portable Power Bank 20000mAh",
+        "description": "Compact and powerful power bank with dual USB ports, fast charging, and LED battery indicator.",
+        "price": 2500
+    },
+    {
+        "id": 4,
+        "name": "Mechanical Gaming Keyboard",
+        "description": "RGB mechanical gaming keyboard with blue switches, customizable lighting, and ergonomic design.",
+        "price": 3800
+    },
+    {
+        "id": 5,
+        "name": "USB-C Fast Charger 65W",
+        "description": "Compact fast charger with USB-C Power Delivery support for smartphones, tablets, and laptops.",
+        "price": 1800
+    },
+    {
+        "id": 6,
+        "name": "Wireless Bluetooth Speaker",
+        "description": "Portable Bluetooth speaker with powerful bass, waterproof design, and 10 hours battery backup.",
+        "price": 2800
+    },
+    {
+        "id": 1,
+        "name": "Wireless Bluetooth Headphones",
+        "description": "High-quality wireless headphones with noise cancellation, long battery life, and deep bass sound.",
+        "price": 3250
+    }
+]
